@@ -127,23 +127,32 @@
 
 ## 📈 Stats
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=19245852">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=19245852&image_size=auto&color_scheme=dark" width="100%">
-    <img alt="Dashboard stats of @zerotn3" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=19245852&image_size=auto&color_scheme=light" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zerotn3&theme=github_dark" width="100%">
+    <img alt="Profile details of @zerotn3" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zerotn3&theme=default" width="100%">
   </picture>
-</a>
+</p>
 
 <details>
-<summary><b>More: streak · languages · trophies</b></summary>
+<summary><b>More: streak · stats · languages</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=zerotn3&theme=tokyonight&hide_border=true" alt="streak" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=zerotn3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" height="170"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zerotn3&theme=github-dark-blue&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=zerotn3&theme=default&hide_border=true" alt="streak"/>
+  </picture>
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zerotn3&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="trophies"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zerotn3&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zerotn3&theme=default" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zerotn3&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zerotn3&theme=default" alt="Repos per language"/>
+  </picture>
 </p>
 
 </details>
